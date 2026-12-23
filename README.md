@@ -22,7 +22,7 @@ My work sits where threat hunting, detection, and incident investigation meet. I
   <tr>
     <td width="42%" valign="top">
       <strong>01 / AI SECURITY OPERATIONS</strong><br />
-      <a href="https://github.com/Seanfrvr/Agentic-AI-Security-Operations-HL"><strong>Agentic AI SOC Operations Lab ↗</strong></a> <em>(Live)</em>
+      <a href="https://github.com/Seanfrvr/Agentic-AI-Security-Operations-HL"><strong>Agentic AI SOC Operations Lab ↗</strong></a> 
     </td>
     <td valign="top">A hands on security operations lab integrating Wazuh, n8n, Google Gemini and Postman. Focused on endpoint monitoring, adversary emulation, detection engineering, AI assisted alert triage, incident response and threat hunting.</td>
   </tr>
